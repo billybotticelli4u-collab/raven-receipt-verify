@@ -1,0 +1,43 @@
+{
+  "name": "raven-receipt-verify",
+  "version": "0.1.0",
+  "description": "Independent, zero-dependency verifier for Raven Receipt v1 — verify a production-signed Solana token evidence receipt locally against Raven's published public key. Reports evidence and coverage gaps, never a safe/unsafe verdict.",
+  "type": "module",
+  "license": "MIT",
+  "homepage": "https://ravenattest.com",
+  "exports": {
+    ".": "./src/index.ts"
+  },
+  "bin": {
+    "raven-verify": "./bin/cli.ts"
+  },
+  "files": [
+    "src",
+    "bin",
+    "examples",
+    "fixtures",
+    "README.md"
+  ],
+  "scripts": {
+    "test": "node --experimental-strip-types --test test/verify.test.ts",
+    "demo": "node --experimental-strip-types examples/verify-live-bonk.ts",
+    "verify": "node --experimental-strip-types bin/cli.ts"
+  },
+  "engines": {
+    "node": ">=22.6"
+  },
+  "keywords": [
+    "solana",
+    "raven",
+    "attestation",
+    "ed25519",
+    "signed-receipt",
+    "token",
+    "token-2022",
+    "verifier"
+  ],
+  "devDependencies": {
+    "@types/node": "^26.0.1",
+    "typescript": "^6.0.3"
+  }
+}
